@@ -26,7 +26,7 @@ Future<void> main() async {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
         apiKey: "AIzaSyBf2VGzy9ZbRV3EnBFm9CICRMOsgy-h2n4",
-        appId: "1:491950036407:web:25a11824d5521425034432",
+        appId: "1:491950036407:android:e1cdffd7cc7cd147034432",
         messagingSenderId: "491950036407",
         projectId: "to-chegando-motoboy-24b4a",
       ),
